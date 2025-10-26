@@ -1,23 +1,17 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import "./App.css";
+import ProfileCard from "./Components/ProfileCard";
+import CounterApp from "./Components/CounterApp";
+import TemperatureConverter from "./extraComponents/TemperatureConverter";
+import UserInfo from "./extraComponents/UserInfo";
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <ProfileCard name="Ali" age={21} profession="Student" />
+      <CounterApp />
+      <TemperatureConverter />
+      <UserInfo name="Hina" email="hina@example.com" country="Pakistan" />
     </div>
   );
 }
